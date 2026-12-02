@@ -2225,11 +2225,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "F:\\Programs\\Bank-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\Talabat.Repository.csproj",
+      "projectUniqueName": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\Talabat.Repository.csproj",
       "projectName": "Talabat.Repository",
-      "projectPath": "F:\\Programs\\Bank-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\Talabat.Repository.csproj",
+      "projectPath": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\Talabat.Repository.csproj",
       "packagesPath": "C:\\Users\\ok\\.nuget\\packages\\",
-      "outputPath": "F:\\Programs\\Bank-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\obj\\",
+      "outputPath": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2251,8 +2251,8 @@
           "framework": "net6.0",
           "targetAlias": "net6.0",
           "projectReferences": {
-            "F:\\Programs\\Bank-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Core\\Talabat.Core.csproj": {
-              "projectPath": "F:\\Programs\\Bank-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Core\\Talabat.Core.csproj"
+            "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Core\\Talabat.Core.csproj": {
+              "projectPath": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Core\\Talabat.Core.csproj"
             }
           }
         }

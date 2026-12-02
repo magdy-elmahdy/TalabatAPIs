@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ThII36GCTAI=",
+  "dgSpecHash": "88kWMQ8wiuc=",
   "success": true,
-  "projectFilePath": "F:\\Programs\\Bank-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.APIs\\Talabat.APIs.csproj",
+  "projectFilePath": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.APIs\\Talabat.APIs.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ok\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\ok\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
