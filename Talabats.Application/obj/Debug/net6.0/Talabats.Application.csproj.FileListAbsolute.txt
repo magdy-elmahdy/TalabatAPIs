@@ -78,3 +78,19 @@ F:\Programs\1-Back-End Route\09 ASP.NET Core Web APIs\TalabatAPIs\Talabats.Appli
 F:\Programs\1-Back-End Route\09 ASP.NET Core Web APIs\TalabatAPIs\Talabats.Application\obj\Debug\net6.0\refint\Talabats.Application.dll
 F:\Programs\1-Back-End Route\09 ASP.NET Core Web APIs\TalabatAPIs\Talabats.Application\obj\Debug\net6.0\Talabats.Application.pdb
 F:\Programs\1-Back-End Route\09 ASP.NET Core Web APIs\TalabatAPIs\Talabats.Application\obj\Debug\net6.0\ref\Talabats.Application.dll
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\bin\Debug\net6.0\Talabats.Application.deps.json
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\bin\Debug\net6.0\Talabats.Application.dll
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\bin\Debug\net6.0\Talabats.Application.pdb
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\bin\Debug\net6.0\Talabat.Core.dll
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\bin\Debug\net6.0\Talabat.Core.pdb
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\obj\Debug\net6.0\Talabats.Application.csproj.AssemblyReference.cache
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\obj\Debug\net6.0\Talabats.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\obj\Debug\net6.0\Talabats.Application.AssemblyInfoInputs.cache
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\obj\Debug\net6.0\Talabats.Application.AssemblyInfo.cs
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\obj\Debug\net6.0\Talabats.Application.csproj.CoreCompileInputs.cache
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\obj\Debug\net6.0\Talabats.Application.sourcelink.json
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\obj\Debug\net6.0\Talabats.E84F1B9A.Up2Date
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\obj\Debug\net6.0\Talabats.Application.dll
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\obj\Debug\net6.0\refint\Talabats.Application.dll
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\obj\Debug\net6.0\Talabats.Application.pdb
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabats.Application\obj\Debug\net6.0\ref\Talabats.Application.dll
