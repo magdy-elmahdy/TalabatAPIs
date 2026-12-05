@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Talabats.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1e5fb18c019d945ff4b81164f4a2ffd61f615c22")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+35c6f935a614c528cb2c2d9403d9f923a0d1fa8e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Talabats.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Talabats.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

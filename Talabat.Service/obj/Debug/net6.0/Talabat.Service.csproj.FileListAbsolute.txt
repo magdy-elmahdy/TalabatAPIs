@@ -21,3 +21,15 @@ F:\Route\09 ASP.NET Core Web APIs\TalabatAPIs\Talabat.Service\obj\Debug\net6.0\T
 F:\Route\09 ASP.NET Core Web APIs\TalabatAPIs\Talabat.Service\obj\Debug\net6.0\refint\Talabat.Service.dll
 F:\Route\09 ASP.NET Core Web APIs\TalabatAPIs\Talabat.Service\obj\Debug\net6.0\Talabat.Service.pdb
 F:\Route\09 ASP.NET Core Web APIs\TalabatAPIs\Talabat.Service\obj\Debug\net6.0\ref\Talabat.Service.dll
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabat.Service\bin\Debug\net6.0\Talabat.Service.deps.json
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabat.Service\bin\Debug\net6.0\Talabat.Service.dll
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabat.Service\bin\Debug\net6.0\Talabat.Service.pdb
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabat.Service\obj\Debug\net6.0\Talabat.Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabat.Service\obj\Debug\net6.0\Talabat.Service.AssemblyInfoInputs.cache
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabat.Service\obj\Debug\net6.0\Talabat.Service.AssemblyInfo.cs
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabat.Service\obj\Debug\net6.0\Talabat.Service.csproj.CoreCompileInputs.cache
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabat.Service\obj\Debug\net6.0\Talabat.Service.sourcelink.json
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabat.Service\obj\Debug\net6.0\Talabat.Service.dll
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabat.Service\obj\Debug\net6.0\refint\Talabat.Service.dll
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabat.Service\obj\Debug\net6.0\Talabat.Service.pdb
+D:\Programs\1-Back-End Route\09 WebApi\TalabatAPIs\Talabat.Service\obj\Debug\net6.0\ref\Talabat.Service.dll
