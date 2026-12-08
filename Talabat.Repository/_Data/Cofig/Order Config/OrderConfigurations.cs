@@ -24,13 +24,15 @@ namespace Talabat.Repository._Data.Cofig.Order_Config
                     (item) =>(OrderStatus) Enum.Parse(typeof(OrderStatus), item)
                 );
             builder.HasOne(o => o.DeliveryMethod)
-                .WithMany()
-                .HasForeignKey(o => o.DeliveryMethodId);
+                .WithMany(item=>item.Orders)
+                .HasForeignKey(o => o.DeliveryMethodId)
+                .OnDelete(DeleteBehavior.SetNull);
             builder.Property(o => o.SubTotal)
                 .HasColumnType("decimal(12,2)");
             builder.HasMany(o => o.Items)
                 .WithOne()
-                .HasForeignKey(oi=>oi.OrderId);
+                .HasForeignKey(oi => oi.OrderId);
+                
             //مستني  OrderId في جدول المني
         }
     }

@@ -31,7 +31,9 @@ namespace Talabat.Repository.Data
         public DbSet<Product> Products { get; set; }
         public DbSet<ProductBrand> ProductBrands { get; set; }
         public DbSet<ProductCategory> ProductCategories { get; set; }
-
+        //ممكن مكتبش اسم الجداول ولما اجي اعمل الكونفيج هعرف اسمها تلقائي من خلال الكونفيجوريشن عشان هي بتطبق 
+        //IEntityTypeConfiguration
+        //انما لو عايز اعيد تسمه الجداول دي وكمان لو حد فتح الملف يعريه ايه الجداول الموجوده عندي
         public DbSet<Order> Orders { get; set; }
         public DbSet<DeliveryMethod> DeliveryMethods { get; set; }
         public DbSet<OrderItem> OrderItems { get; set; }
