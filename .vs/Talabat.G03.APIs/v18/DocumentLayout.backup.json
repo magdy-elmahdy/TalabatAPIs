@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{00E3A755-E002-4241-874C-526EE218E94E}|Talabat.Core\\Talabat.Core.csproj|f:\\programs\\1-back-end route\\09 asp.net core web apis\\talabatapis\\talabat.core\\entities\\order aggregate\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00E3A755-E002-4241-874C-526EE218E94E}|Talabat.Core\\Talabat.Core.csproj|solutionrelative:talabat.core\\entities\\order aggregate\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3B7D2532-2111-4F12-844F-2072879B8C34}|Talabat.Repository\\Talabat.Repository.csproj|f:\\programs\\1-back-end route\\09 asp.net core web apis\\talabatapis\\talabat.repository\\_data\\storecontextseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B7D2532-2111-4F12-844F-2072879B8C34}|Talabat.Repository\\Talabat.Repository.csproj|solutionrelative:talabat.repository\\_data\\storecontextseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3B7D2532-2111-4F12-844F-2072879B8C34}|Talabat.Repository\\Talabat.Repository.csproj|f:\\programs\\1-back-end route\\09 asp.net core web apis\\talabatapis\\talabat.repository\\_data\\cofig\\order config\\orderitemconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3B7D2532-2111-4F12-844F-2072879B8C34}|Talabat.Repository\\Talabat.Repository.csproj|solutionrelative:talabat.repository\\_data\\cofig\\order config\\orderitemconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3B7D2532-2111-4F12-844F-2072879B8C34}|Talabat.Repository\\Talabat.Repository.csproj|f:\\programs\\1-back-end route\\09 asp.net core web apis\\talabatapis\\talabat.repository\\_data\\storecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B7D2532-2111-4F12-844F-2072879B8C34}|Talabat.Repository\\Talabat.Repository.csproj|solutionrelative:talabat.repository\\_data\\storecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3B7D2532-2111-4F12-844F-2072879B8C34}|Talabat.Repository\\Talabat.Repository.csproj|f:\\programs\\1-back-end route\\09 asp.net core web apis\\talabatapis\\talabat.repository\\_data\\cofig\\order config\\orderconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -19,16 +19,12 @@
       "RelativeMoniker": "D:0:0:{00E3A755-E002-4241-874C-526EE218E94E}|Talabat.Core\\Talabat.Core.csproj|solutionrelative:talabat.core\\entities\\order aggregate\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3B7D2532-2111-4F12-844F-2072879B8C34}|Talabat.Repository\\Talabat.Repository.csproj|f:\\programs\\1-back-end route\\09 asp.net core web apis\\talabatapis\\talabat.repository\\_data\\migrations\\20261208154212_ordermodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3B7D2532-2111-4F12-844F-2072879B8C34}|Talabat.Repository\\Talabat.Repository.csproj|solutionrelative:talabat.repository\\_data\\migrations\\20261208154212_ordermodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3B7D2532-2111-4F12-844F-2072879B8C34}|Talabat.Repository\\Talabat.Repository.csproj|f:\\programs\\1-back-end route\\09 asp.net core web apis\\talabatapis\\talabat.repository\\_data\\cofig\\order config\\orderitemconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B7D2532-2111-4F12-844F-2072879B8C34}|Talabat.Repository\\Talabat.Repository.csproj|solutionrelative:talabat.repository\\_data\\cofig\\order config\\orderitemconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{00E3A755-E002-4241-874C-526EE218E94E}|Talabat.Core\\Talabat.Core.csproj|f:\\programs\\1-back-end route\\09 asp.net core web apis\\talabatapis\\talabat.core\\entities\\order aggregate\\deliverymethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00E3A755-E002-4241-874C-526EE218E94E}|Talabat.Core\\Talabat.Core.csproj|solutionrelative:talabat.core\\entities\\order aggregate\\deliverymethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3B7D2532-2111-4F12-844F-2072879B8C34}|Talabat.Repository\\Talabat.Repository.csproj|f:\\programs\\1-back-end route\\09 asp.net core web apis\\talabatapis\\talabat.repository\\_data\\storecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3B7D2532-2111-4F12-844F-2072879B8C34}|Talabat.Repository\\Talabat.Repository.csproj|solutionrelative:talabat.repository\\_data\\storecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{00E3A755-E002-4241-874C-526EE218E94E}|Talabat.Core\\Talabat.Core.csproj|f:\\programs\\1-back-end route\\09 asp.net core web apis\\talabatapis\\talabat.core\\entities\\order aggregate\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00E3A755-E002-4241-874C-526EE218E94E}|Talabat.Core\\Talabat.Core.csproj|solutionrelative:talabat.core\\entities\\order aggregate\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,11 +34,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StoreContextSeed.cs",
+              "DocumentMoniker": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\_Data\\StoreContextSeed.cs",
+              "RelativeDocumentMoniker": "Talabat.Repository\\_Data\\StoreContextSeed.cs",
+              "ToolTip": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\_Data\\StoreContextSeed.cs",
+              "RelativeToolTip": "Talabat.Repository\\_Data\\StoreContextSeed.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwEcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T20:28:49.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "StoreContext.cs",
+              "DocumentMoniker": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\_Data\\StoreContext.cs",
+              "RelativeDocumentMoniker": "Talabat.Repository\\_Data\\StoreContext.cs",
+              "ToolTip": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\_Data\\StoreContext.cs",
+              "RelativeToolTip": "Talabat.Repository\\_Data\\StoreContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T20:30:48.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "OrderItemConfigurations.cs",
               "DocumentMoniker": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\_Data\\Cofig\\Order Config\\OrderItemConfigurations.cs",
               "RelativeDocumentMoniker": "Talabat.Repository\\_Data\\Cofig\\Order Config\\OrderItemConfigurations.cs",
@@ -50,8 +72,7 @@
               "RelativeToolTip": "Talabat.Repository\\_Data\\Cofig\\Order Config\\OrderItemConfigurations.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T16:04:04.814Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T16:04:04.814Z"
             },
             {
               "$type": "Document",
@@ -61,14 +82,14 @@
               "RelativeDocumentMoniker": "Talabat.Repository\\_Data\\Cofig\\Order Config\\OrderConfigurations.cs",
               "ToolTip": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\_Data\\Cofig\\Order Config\\OrderConfigurations.cs",
               "RelativeToolTip": "Talabat.Repository\\_Data\\Cofig\\Order Config\\OrderConfigurations.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAkwCIAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T08:58:47.515Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "OrderItem.cs",
               "DocumentMoniker": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Core\\Entities\\Order Aggregate\\OrderItem.cs",
               "RelativeDocumentMoniker": "Talabat.Core\\Entities\\Order Aggregate\\OrderItem.cs",
@@ -76,8 +97,7 @@
               "RelativeToolTip": "Talabat.Core\\Entities\\Order Aggregate\\OrderItem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T15:48:24.107Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T15:48:24.107Z"
             },
             {
               "$type": "Document",
@@ -89,47 +109,7 @@
               "RelativeToolTip": "Talabat.Core\\Entities\\Order Aggregate\\Order.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAADwvxEAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T08:53:44.138Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "20261208154212_OrderModule.cs",
-              "DocumentMoniker": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\_Data\\Migrations\\20261208154212_OrderModule.cs",
-              "RelativeDocumentMoniker": "Talabat.Repository\\_Data\\Migrations\\20261208154212_OrderModule.cs",
-              "ToolTip": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\_Data\\Migrations\\20261208154212_OrderModule.cs",
-              "RelativeToolTip": "Talabat.Repository\\_Data\\Migrations\\20261208154212_OrderModule.cs",
-              "ViewState": "AgIAADoAAAAAAAAAAAAgwEsAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T15:44:49.139Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "DeliveryMethod.cs",
-              "DocumentMoniker": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Core\\Entities\\Order Aggregate\\DeliveryMethod.cs",
-              "RelativeDocumentMoniker": "Talabat.Core\\Entities\\Order Aggregate\\DeliveryMethod.cs",
-              "ToolTip": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Core\\Entities\\Order Aggregate\\DeliveryMethod.cs",
-              "RelativeToolTip": "Talabat.Core\\Entities\\Order Aggregate\\DeliveryMethod.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T08:58:20.162Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "StoreContext.cs",
-              "DocumentMoniker": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\_Data\\StoreContext.cs",
-              "RelativeDocumentMoniker": "Talabat.Repository\\_Data\\StoreContext.cs",
-              "ToolTip": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\_Data\\StoreContext.cs",
-              "RelativeToolTip": "Talabat.Repository\\_Data\\StoreContext.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAowA4AAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T11:42:56.389Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T08:53:44.138Z"
             }
           ]
         }

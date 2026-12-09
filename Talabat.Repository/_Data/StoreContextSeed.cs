@@ -1,10 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data;
 using System.Linq;
 using System.Text;
 using System.Text.Json;
 using System.Threading.Tasks;
 using Talabat.Core.Entities;
+using Talabat.Core.Entities.Order_Aggregate;
 
 namespace Talabat.Repository.Data
 {
@@ -52,6 +54,20 @@ namespace Talabat.Repository.Data
                     foreach (var item in Products)
                     {
                         _dbContext.Set<Product>().Add(item);
+                    }
+                }
+                await _dbContext.SaveChangesAsync();
+            }
+            // delivery Seed
+            if (_dbContext.Set<DeliveryMethod>().Count() == 0)
+            {
+                var DeliveryMethodData = File.ReadAllText("../Talabat.Repository/_Data/DataSeed/delivery.json");
+                var DeliveryMethods = JsonSerializer.Deserialize<List<DeliveryMethod>>(DeliveryMethodData);
+                if (DeliveryMethods?.Count() > 0)
+                {
+                    foreach (var item in DeliveryMethods)
+                    {
+                        _dbContext.Set<DeliveryMethod>().Add(item);
                     }
                 }
                 await _dbContext.SaveChangesAsync();
