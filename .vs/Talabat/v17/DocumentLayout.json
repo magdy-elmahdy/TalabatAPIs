@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programs\\1-Back-End Route\\09 WebApi\\TalabatAPIs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B7D2532-2111-4F12-844F-2072879B8C34}|Talabat.Repository\\Talabat.Repository.csproj|d:\\programs\\1-back-end route\\09 webapi\\talabatapis\\talabat.repository\\_data\\storecontextseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B7D2532-2111-4F12-844F-2072879B8C34}|Talabat.Repository\\Talabat.Repository.csproj|solutionrelative:talabat.repository\\_data\\storecontextseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StoreContextSeed.cs",
+              "DocumentMoniker": "D:\\Programs\\1-Back-End Route\\09 WebApi\\TalabatAPIs\\Talabat.Repository\\_Data\\StoreContextSeed.cs",
+              "RelativeDocumentMoniker": "Talabat.Repository\\_Data\\StoreContextSeed.cs",
+              "ToolTip": "D:\\Programs\\1-Back-End Route\\09 WebApi\\TalabatAPIs\\Talabat.Repository\\_Data\\StoreContextSeed.cs",
+              "RelativeToolTip": "Talabat.Repository\\_Data\\StoreContextSeed.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwEQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T20:35:30.664Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
