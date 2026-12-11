@@ -15,7 +15,11 @@ namespace Talabat.Core.Reposotories.Centext
         Task<T?> getWithSpectAsync(ISpacifications<T> Spect);
         Task<IReadOnlyList<T>> getAllWithSpectAsync(ISpacifications<T> Spect);
         Task<int> GetCountAsync(ISpacifications<T> Spect);
-        Task AddAsync(T entity);
+        //مش محتاج اعملهم اسينك بعمل الاضافه بس كده في لو عايز اخلي البرايمري كيري بتبع باترن معين في الكتابه غير كده كله من غير اسينك عادي 
+        void Add(T entity);
+        void Remove(T entity);
+        void Update(T entity);
+
 
     }
 }

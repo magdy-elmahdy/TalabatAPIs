@@ -51,5 +51,19 @@ namespace Talabat.Repository
             await _storeContext.Set<T>().AddAsync(entity);
         }
 
+        public void Add(T entity)
+        {
+            _storeContext.Add(entity);
+        }
+
+        public void Remove(T entity)
+        {
+            _storeContext.Remove(entity);
+        }
+
+        public void Update(T entity)
+        {
+            _storeContext.Update(entity);
+        }
     }
 }

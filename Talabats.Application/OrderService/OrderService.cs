@@ -13,11 +13,17 @@ namespace Talabats.Application.OrderService
     {
         private readonly IBasketRepository _basketRepo;
         private readonly IGenericReposotory<Product> _productRepo;
+        private readonly IGenericReposotory<DeliveryMethod> _deliveryMethod;
+        private readonly IGenericReposotory<Order> _orderRepo;
 
-        public OrderService(IBasketRepository basketRepo, IGenericReposotory<Product> productRepo)
+        public OrderService(IBasketRepository basketRepo, IGenericReposotory<Product> productRepo,
+            IGenericReposotory<DeliveryMethod> deliveryMethod,
+            IGenericReposotory<Order> orderRepo)
         {
             _basketRepo = basketRepo;
             _productRepo = productRepo;
+            _deliveryMethod = deliveryMethod;
+            _orderRepo= orderRepo;
         }
         public async Task<Order> CreateOrderAsync(string buyerEmail, string basketId, int deliveryMethodId, Talabat.Core.Entities.Order_Aggregate.Address shippingAddress)
         {
@@ -31,8 +37,32 @@ namespace Talabats.Application.OrderService
                     var product = await _productRepo.getAsync(item.Id);
                     var productItemOrdered = new ProductItemOrdered(item.Id, product.Name, product.PictureUrl);
                     var orderItem = new OrderItem(productItemOrdered, item.Price, item.Quantity);
+                    orderItems.Add(orderItem);
                 }
             }
+
+            // 3. Calculate SubTotal
+            var subTotal = orderItems.Sum(item => item.Price * item.Quantity);
+
+            // 4. get Delivery Method
+            var deliveryMetod =await _deliveryMethod.getAsync(deliveryMethodId);
+
+            // 5. Create Order
+
+            var order = new Order(buyerEmail, shippingAddress, deliveryMetod, orderItems, subTotal);
+            //طريقه تانيه اعمل بيها الاوبجيكت 
+            //var order = new Order(
+            //    buyerEmail: buyerEmail, shippingAddress: shippingAddress, items: orderItems,
+            //    subTotal: subTotal, deliveryMethod: deliveryMetod
+            //);
+
+            // 6. Add Order To Database [TODO]
+            //return await _orderRepo.AddAsync(order);
+
+
+
+
+
             throw new NotImplementedException();
         }
 
