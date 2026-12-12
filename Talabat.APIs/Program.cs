@@ -5,6 +5,7 @@ using StackExchange.Redis;
 using Talabat.APIs.Errors;
 using Talabat.APIs.Helprer;
 using Talabat.APIs.Middlewares;
+using Talabat.Core;
 using Talabat.Core.Entities;
 using Talabat.Core.Reposotories.Centext;
 using Talabat.Core.Services.Contract;
@@ -42,6 +43,7 @@ namespace Talabat.APIs
             });
             webApplicationBuilder.Services.AddScoped(typeof(IGenericReposotory<>), typeof(GenericReposotory<>));
             webApplicationBuilder.Services.AddScoped(typeof(IBasketRepository), typeof(BasketRepository));
+            webApplicationBuilder.Services.AddScoped(typeof(IUnitOfWork), typeof(UnitOfWork));
             webApplicationBuilder.Services.AddAutoMapper(typeof(MappigProfiles));
             webApplicationBuilder.Services.AddScoped(typeof(IAuthService), typeof(AuthService));
             webApplicationBuilder.Services.Configure<ApiBehaviorOptions>(ApiBehaviorOptions =>

@@ -280,32 +280,6 @@
   },
   {
     "ContainingType": "Talabat.APIs.Controllers.ProductsController",
-    "Method": "AddProduct",
-    "RelativePath": "api/Products",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "productDto",
-        "Type": "Talabat.APIs.Dtos.ProductCreateDto",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": [
-      {
-        "Type": "Talabat.APIs.Dtos.ProductToReturnDto",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
-  },
-  {
-    "ContainingType": "Talabat.APIs.Controllers.ProductsController",
     "Method": "getProductById",
     "RelativePath": "api/Products/{id}",
     "HttpMethod": "GET",

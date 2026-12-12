@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Talabat.Core;
 using Talabat.Core.Entities;
 using Talabat.Core.Entities.Order_Aggregate;
 using Talabat.Core.Reposotories.Centext;
@@ -15,15 +16,21 @@ namespace Talabats.Application.OrderService
         private readonly IGenericReposotory<Product> _productRepo;
         private readonly IGenericReposotory<DeliveryMethod> _deliveryMethod;
         private readonly IGenericReposotory<Order> _orderRepo;
+        private readonly IUnitOfWork _unitOfWork;
 
-        public OrderService(IBasketRepository basketRepo, IGenericReposotory<Product> productRepo,
+        public OrderService(
+            IBasketRepository basketRepo,
+            IGenericReposotory<Product> productRepo,
             IGenericReposotory<DeliveryMethod> deliveryMethod,
-            IGenericReposotory<Order> orderRepo)
+            IGenericReposotory<Order> orderRepo,
+            IUnitOfWork unitOfWork
+            )
         {
             _basketRepo = basketRepo;
             _productRepo = productRepo;
             _deliveryMethod = deliveryMethod;
             _orderRepo= orderRepo;
+            _unitOfWork = unitOfWork;
         }
         public async Task<Order> CreateOrderAsync(string buyerEmail, string basketId, int deliveryMethodId, Talabat.Core.Entities.Order_Aggregate.Address shippingAddress)
         {
@@ -34,7 +41,8 @@ namespace Talabats.Application.OrderService
             {
                 foreach (var item in basket.Items)
                 {
-                    var product = await _productRepo.getAsync(item.Id);
+                    //var product = await _unitOfWork.ProductRepo.getAsync(item.Id);
+                    var product = await _unitOfWork.Repository<Product>().getAsync(item.Id);
                     var productItemOrdered = new ProductItemOrdered(item.Id, product.Name, product.PictureUrl);
                     var orderItem = new OrderItem(productItemOrdered, item.Price, item.Quantity);
                     orderItems.Add(orderItem);
@@ -45,7 +53,7 @@ namespace Talabats.Application.OrderService
             var subTotal = orderItems.Sum(item => item.Price * item.Quantity);
 
             // 4. get Delivery Method
-            var deliveryMetod =await _deliveryMethod.getAsync(deliveryMethodId);
+            var deliveryMetod =await _unitOfWork.Repository<DeliveryMethod>().getAsync(deliveryMethodId);
 
             // 5. Create Order
 
@@ -57,8 +65,7 @@ namespace Talabats.Application.OrderService
             //);
 
             // 6. Add Order To Database [TODO]
-            //return await _orderRepo.AddAsync(order);
-
+            _unitOfWork.Repository<Order>().Add(order);
 
 
 
