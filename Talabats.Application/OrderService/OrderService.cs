@@ -54,6 +54,7 @@ namespace Talabats.Application.OrderService
 
             // 4. get Delivery Method
             var deliveryMetod =await _unitOfWork.Repository<DeliveryMethod>().getAsync(deliveryMethodId);
+            //var deliveryMetod =await _storeContext.DeliveryMethods.FindAsync(deliveryMethodId);
 
             // 5. Create Order
 
@@ -66,8 +67,7 @@ namespace Talabats.Application.OrderService
 
             // 6. Add Order To Database [TODO]
             _unitOfWork.Repository<Order>().Add(order);
-
-
+            _unitOfWork.CompeleteAsync();
 
 
             throw new NotImplementedException();

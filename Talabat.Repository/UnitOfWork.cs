@@ -44,9 +44,9 @@ namespace Talabat.Repository
             return (IGenericReposotory<T>)_repositories[key]!;
         }
 
-        public Task<int> CompeleteAsync()
+        public  Task<int> CompeleteAsync()
         {
-            return _storeContext.SaveChangesAsync();
+            return  _storeContext.SaveChangesAsync();
         }
 
         public ValueTask DisposeAsync()
