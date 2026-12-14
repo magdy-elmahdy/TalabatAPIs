@@ -32,7 +32,7 @@ namespace Talabats.Application.OrderService
             _orderRepo= orderRepo;
             _unitOfWork = unitOfWork;
         }
-        public async Task<Order> CreateOrderAsync(string buyerEmail, string basketId, int deliveryMethodId, Talabat.Core.Entities.Order_Aggregate.Address shippingAddress)
+        public async Task<Order?> CreateOrderAsync(string buyerEmail, string basketId, int deliveryMethodId, Talabat.Core.Entities.Order_Aggregate.Address shippingAddress)
         {
             var basket = await _basketRepo.GetBasketAsnc(basketId);
             var orderItems = new List<OrderItem>();
@@ -66,11 +66,13 @@ namespace Talabats.Application.OrderService
             //);
 
             // 6. Add Order To Database [TODO]
-            _unitOfWork.Repository<Order>().Add(order);
-            _unitOfWork.CompeleteAsync();
+            await _unitOfWork.Repository<Order>().AddAsync(order);
+            //حطيت هنا اويت عشان استخرج ال إنت من ال تاسك
+            var result =await _unitOfWork.CompeleteAsync();
+            //طالما فيه احتمال انه يرجع نل يبقي لازم اخلي ال ميثود ممكن ترجع نل كمان
+            if (result <= 0) return null;
+            return order;
 
-
-            throw new NotImplementedException();
         }
 
         public Task<IReadOnlyList<DeliveryMethod>> GetDeliveryMethodsAsync()

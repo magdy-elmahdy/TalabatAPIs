@@ -46,8 +46,16 @@ namespace Talabat.Repository
         {
             return await SpacificationEvaluator<T>.getQuery(_storeContext.Set<T>(), Spect).CountAsync();
         }
+
+
+
+
+
+
         public async Task AddAsync(T entity)
         {
+            //هنا مش محتاج ارجع حاجه 
+            //وطالما الميثود تاسك فقط فهي كد مش بترجع حاجه بس هحتاج علي لاول اويت لحد ما تخلص عشان اعرف ان الاضافه تمت
             await _storeContext.Set<T>().AddAsync(entity);
         }
 

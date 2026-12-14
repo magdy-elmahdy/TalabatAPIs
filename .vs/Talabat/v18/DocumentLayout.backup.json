@@ -54,8 +54,7 @@
               "RelativeToolTip": "Talabats.Application\\OrderService\\OrderService.cs",
               "ViewState": "AgIAACIAAAAAAAAAAIA2wCQAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T11:32:27.403Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T11:32:27.403Z"
             },
             {
               "$type": "Document",
@@ -80,8 +79,7 @@
               "RelativeToolTip": "Talabat.Core\\IUnitOfWork.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T11:23:20.37Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-13T11:23:20.37Z"
             },
             {
               "$type": "Document",
@@ -93,8 +91,7 @@
               "RelativeToolTip": "Talabat.APIs\\Controllers\\ProductsController.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAlwBkAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T11:23:20.384Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-13T11:23:20.384Z"
             },
             {
               "$type": "Document",
@@ -106,8 +103,7 @@
               "RelativeToolTip": "Talabat.Repository\\GenericReposotory.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAAA1wCUAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T11:23:20.386Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-13T11:23:20.386Z"
             },
             {
               "$type": "Document",
@@ -119,8 +115,7 @@
               "RelativeToolTip": "Talabat.Core\\Reposotories.Centext\\IGenericReposotory.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T11:23:20.386Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-13T11:23:20.386Z"
             },
             {
               "$type": "Document",
@@ -132,8 +127,7 @@
               "RelativeToolTip": "Talabat.Core\\Entities\\Order Aggregate\\Order.cs",
               "ViewState": "AgIAABkAAAAAAAAAAAAgwCIAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T11:23:20.386Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-13T11:23:20.386Z"
             },
             {
               "$type": "Document",
