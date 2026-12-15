@@ -1074,6 +1074,16 @@
           "bin/placeholder/Talabat.Repository.dll": {}
         }
       },
+      "Talabat.Service/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v6.0",
+        "compile": {
+          "bin/placeholder/Talabat.Service.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Talabat.Service.dll": {}
+        }
+      },
       "Talabats.Application/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v6.0",
@@ -2875,6 +2885,11 @@
       "path": "../Talabat.Repository/Talabat.Repository.csproj",
       "msbuildProject": "../Talabat.Repository/Talabat.Repository.csproj"
     },
+    "Talabat.Service/1.0.0": {
+      "type": "project",
+      "path": "../Talabat.Service/Talabat.Service.csproj",
+      "msbuildProject": "../Talabat.Service/Talabat.Service.csproj"
+    },
     "Talabats.Application/1.0.0": {
       "type": "project",
       "path": "../Talabats.Application/Talabats.Application.csproj",
@@ -2886,7 +2901,9 @@
       "AutoMapper.Extensions.Microsoft.DependencyInjection >= 12.0.1",
       "Microsoft.EntityFrameworkCore.Tools >= 6.0.29",
       "Swashbuckle.AspNetCore >= 6.5.0",
+      "Talabat.Core >= 1.0.0",
       "Talabat.Repository >= 1.0.0",
+      "Talabat.Service >= 1.0.0",
       "Talabats.Application >= 1.0.0"
     ]
   },
@@ -2923,8 +2940,14 @@
           "framework": "net6.0",
           "targetAlias": "net6.0",
           "projectReferences": {
+            "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Core\\Talabat.Core.csproj": {
+              "projectPath": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Core\\Talabat.Core.csproj"
+            },
             "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\Talabat.Repository.csproj": {
               "projectPath": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Repository\\Talabat.Repository.csproj"
+            },
+            "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Service\\Talabat.Service.csproj": {
+              "projectPath": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabat.Service\\Talabat.Service.csproj"
             },
             "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabats.Application\\Talabats.Application.csproj": {
               "projectPath": "F:\\Programs\\1-Back-End Route\\09 ASP.NET Core Web APIs\\TalabatAPIs\\Talabats.Application\\Talabats.Application.csproj"

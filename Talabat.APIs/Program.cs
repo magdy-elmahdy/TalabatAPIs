@@ -14,6 +14,7 @@ using Talabat.Repository;
 using Talabat.Repository._Identity;
 using Talabat.Repository.Data;
 using Talabats.Application.AuthService;
+using Talabats.Application.OrderService;
 
 namespace Talabat.APIs
 {
@@ -42,6 +43,8 @@ namespace Talabat.APIs
                 return ConnectionMultiplexer.Connect(connection);
             });
             webApplicationBuilder.Services.AddScoped(typeof(IGenericReposotory<>), typeof(GenericReposotory<>));
+
+            webApplicationBuilder.Services.AddScoped(typeof(IOrderService), typeof(OrderService));
             webApplicationBuilder.Services.AddScoped(typeof(IBasketRepository), typeof(BasketRepository));
             webApplicationBuilder.Services.AddScoped(typeof(IUnitOfWork), typeof(UnitOfWork));
             webApplicationBuilder.Services.AddAutoMapper(typeof(MappigProfiles));

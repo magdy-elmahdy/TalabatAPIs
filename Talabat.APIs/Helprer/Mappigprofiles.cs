@@ -1,6 +1,7 @@
 ﻿using AutoMapper;
 using Talabat.APIs.Dtos;
 using Talabat.Core.Entities;
+using Talabat.Core.Entities.Order_Aggregate;
 
 namespace Talabat.APIs.Helprer
 {
@@ -17,7 +18,8 @@ namespace Talabat.APIs.Helprer
             //هيجيلك دي تي او حوله ل انتتي
             CreateMap<CustomerBasketDto, CustomerBasket>();
             CreateMap<BasketItemDto ,BasketItem>();
-            CreateMap<Address, AddressDto>().ReverseMap();
+            CreateMap<Talabat.Core.Entities.Address, AddressDto>().ReverseMap();
+            CreateMap<OrderAddressDto, Talabat.Core.Entities.Order_Aggregate.Address>();
         }
     }
 }

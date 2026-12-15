@@ -11,7 +11,9 @@
           "AutoMapper.Extensions.Microsoft.DependencyInjection": "12.0.1",
           "Microsoft.EntityFrameworkCore.Tools": "6.0.29",
           "Swashbuckle.AspNetCore": "6.5.0",
+          "Talabat.Core": "1.0.0",
           "Talabat.Repository": "1.0.0",
+          "Talabat.Service": "1.0.0",
           "Talabats.Application": "1.0.0"
         },
         "runtime": {
@@ -500,6 +502,14 @@
           }
         }
       },
+      "Talabat.Service/1.0.0": {
+        "runtime": {
+          "Talabat.Service.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
       "Talabats.Application/1.0.0": {
         "dependencies": {
           "Microsoft.AspNetCore.Authentication.JwtBearer": "6.0.0",
@@ -792,6 +802,11 @@
       "sha512": ""
     },
     "Talabat.Repository/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Talabat.Service/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
