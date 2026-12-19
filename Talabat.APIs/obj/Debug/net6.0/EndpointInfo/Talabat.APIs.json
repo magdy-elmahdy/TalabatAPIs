@@ -14,17 +14,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/LoginDto"
+                "$ref": "#/components/schemas/Talabat.APIs.Dtos.LoginDto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/LoginDto"
+                "$ref": "#/components/schemas/Talabat.APIs.Dtos.LoginDto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/LoginDto"
+                "$ref": "#/components/schemas/Talabat.APIs.Dtos.LoginDto"
               }
             }
           }
@@ -35,17 +35,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/UserDto"
+                  "$ref": "#/components/schemas/Talabat.APIs.Dtos.UserDto"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/UserDto"
+                  "$ref": "#/components/schemas/Talabat.APIs.Dtos.UserDto"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/UserDto"
+                  "$ref": "#/components/schemas/Talabat.APIs.Dtos.UserDto"
                 }
               }
             }
@@ -62,17 +62,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/RegisterDto"
+                "$ref": "#/components/schemas/Talabat.APIs.Dtos.RegisterDto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/RegisterDto"
+                "$ref": "#/components/schemas/Talabat.APIs.Dtos.RegisterDto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/RegisterDto"
+                "$ref": "#/components/schemas/Talabat.APIs.Dtos.RegisterDto"
               }
             }
           }
@@ -83,17 +83,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/UserDto"
+                  "$ref": "#/components/schemas/Talabat.APIs.Dtos.UserDto"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/UserDto"
+                  "$ref": "#/components/schemas/Talabat.APIs.Dtos.UserDto"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/UserDto"
+                  "$ref": "#/components/schemas/Talabat.APIs.Dtos.UserDto"
                 }
               }
             }
@@ -112,17 +112,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/UserDto"
+                  "$ref": "#/components/schemas/Talabat.APIs.Dtos.UserDto"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/UserDto"
+                  "$ref": "#/components/schemas/Talabat.APIs.Dtos.UserDto"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/UserDto"
+                  "$ref": "#/components/schemas/Talabat.APIs.Dtos.UserDto"
                 }
               }
             }
@@ -141,17 +141,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/Address"
+                  "$ref": "#/components/schemas/Talabat.Core.Entities.Address"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Address"
+                  "$ref": "#/components/schemas/Talabat.Core.Entities.Address"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Address"
+                  "$ref": "#/components/schemas/Talabat.Core.Entities.Address"
                 }
               }
             }
@@ -166,17 +166,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/AddressDto"
+                "$ref": "#/components/schemas/Talabat.APIs.Dtos.AddressDto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/AddressDto"
+                "$ref": "#/components/schemas/Talabat.APIs.Dtos.AddressDto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/AddressDto"
+                "$ref": "#/components/schemas/Talabat.APIs.Dtos.AddressDto"
               }
             }
           }
@@ -187,17 +187,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/AddressDto"
+                  "$ref": "#/components/schemas/Talabat.APIs.Dtos.AddressDto"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/AddressDto"
+                  "$ref": "#/components/schemas/Talabat.APIs.Dtos.AddressDto"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/AddressDto"
+                  "$ref": "#/components/schemas/Talabat.APIs.Dtos.AddressDto"
                 }
               }
             }
@@ -225,17 +225,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/CustomerBasket"
+                  "$ref": "#/components/schemas/Talabat.Core.Entities.CustomerBasket"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CustomerBasket"
+                  "$ref": "#/components/schemas/Talabat.Core.Entities.CustomerBasket"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CustomerBasket"
+                  "$ref": "#/components/schemas/Talabat.Core.Entities.CustomerBasket"
                 }
               }
             }
@@ -250,17 +250,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/CustomerBasketDto"
+                "$ref": "#/components/schemas/Talabat.APIs.Dtos.CustomerBasketDto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/CustomerBasketDto"
+                "$ref": "#/components/schemas/Talabat.APIs.Dtos.CustomerBasketDto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/CustomerBasketDto"
+                "$ref": "#/components/schemas/Talabat.APIs.Dtos.CustomerBasketDto"
               }
             }
           }
@@ -271,17 +271,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/CustomerBasket"
+                  "$ref": "#/components/schemas/Talabat.Core.Entities.CustomerBasket"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CustomerBasket"
+                  "$ref": "#/components/schemas/Talabat.Core.Entities.CustomerBasket"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CustomerBasket"
+                  "$ref": "#/components/schemas/Talabat.Core.Entities.CustomerBasket"
                 }
               }
             }
@@ -355,6 +355,54 @@
         }
       }
     },
+    "/api/Orders": {
+      "post": {
+        "tags": [
+          "Orders"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Talabat.APIs.Dtos.OrderDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Talabat.APIs.Dtos.OrderDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Talabat.APIs.Dtos.OrderDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Talabat.Core.Entities.Order_Aggregate.Order"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Talabat.Core.Entities.Order_Aggregate.Order"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Talabat.Core.Entities.Order_Aggregate.Order"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/Products": {
       "get": {
         "tags": [
@@ -414,17 +462,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/ProductToReturnDtoPagination"
+                  "$ref": "#/components/schemas/Talabat.APIs.Helprer.Pagination`1[[Talabat.APIs.Dtos.ProductToReturnDto, Talabat.APIs, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/ProductToReturnDtoPagination"
+                  "$ref": "#/components/schemas/Talabat.APIs.Helprer.Pagination`1[[Talabat.APIs.Dtos.ProductToReturnDto, Talabat.APIs, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/ProductToReturnDtoPagination"
+                  "$ref": "#/components/schemas/Talabat.APIs.Helprer.Pagination`1[[Talabat.APIs.Dtos.ProductToReturnDto, Talabat.APIs, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"
                 }
               }
             }
@@ -454,17 +502,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/ProductToReturnDto"
+                  "$ref": "#/components/schemas/Talabat.APIs.Dtos.ProductToReturnDto"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/ProductToReturnDto"
+                  "$ref": "#/components/schemas/Talabat.APIs.Dtos.ProductToReturnDto"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/ProductToReturnDto"
+                  "$ref": "#/components/schemas/Talabat.APIs.Dtos.ProductToReturnDto"
                 }
               }
             }
@@ -485,7 +533,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/ProductBrand"
+                    "$ref": "#/components/schemas/Talabat.Core.Entities.ProductBrand"
                   }
                 }
               },
@@ -493,7 +541,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/ProductBrand"
+                    "$ref": "#/components/schemas/Talabat.Core.Entities.ProductBrand"
                   }
                 }
               },
@@ -501,7 +549,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/ProductBrand"
+                    "$ref": "#/components/schemas/Talabat.Core.Entities.ProductBrand"
                   }
                 }
               }
@@ -523,7 +571,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/ProductCategory"
+                    "$ref": "#/components/schemas/Talabat.Core.Entities.ProductCategory"
                   }
                 }
               },
@@ -531,7 +579,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/ProductCategory"
+                    "$ref": "#/components/schemas/Talabat.Core.Entities.ProductCategory"
                   }
                 }
               },
@@ -539,7 +587,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/ProductCategory"
+                    "$ref": "#/components/schemas/Talabat.Core.Entities.ProductCategory"
                   }
                 }
               }
@@ -562,7 +610,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/WeatherForecast"
+                    "$ref": "#/components/schemas/Talabat.APIs.WeatherForecast"
                   }
                 }
               },
@@ -570,7 +618,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/WeatherForecast"
+                    "$ref": "#/components/schemas/Talabat.APIs.WeatherForecast"
                   }
                 }
               },
@@ -578,7 +626,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/WeatherForecast"
+                    "$ref": "#/components/schemas/Talabat.APIs.WeatherForecast"
                   }
                 }
               }
@@ -590,37 +638,7 @@
   },
   "components": {
     "schemas": {
-      "Address": {
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "firstName": {
-            "type": "string",
-            "nullable": true
-          },
-          "lastName": {
-            "type": "string",
-            "nullable": true
-          },
-          "street": {
-            "type": "string",
-            "nullable": true
-          },
-          "city": {
-            "type": "string",
-            "nullable": true
-          },
-          "country": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "AddressDto": {
+      "Talabat.APIs.Dtos.AddressDto": {
         "required": [
           "city",
           "country",
@@ -653,41 +671,7 @@
         },
         "additionalProperties": false
       },
-      "BasketItem": {
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "productName": {
-            "type": "string",
-            "nullable": true
-          },
-          "pictureUrl": {
-            "type": "string",
-            "nullable": true
-          },
-          "price": {
-            "type": "number",
-            "format": "double"
-          },
-          "category": {
-            "type": "string",
-            "nullable": true
-          },
-          "brand": {
-            "type": "string",
-            "nullable": true
-          },
-          "quantity": {
-            "type": "integer",
-            "format": "int32"
-          }
-        },
-        "additionalProperties": false
-      },
-      "BasketItemDto": {
+      "Talabat.APIs.Dtos.BasketItemDto": {
         "required": [
           "brand",
           "category",
@@ -732,24 +716,7 @@
         },
         "additionalProperties": false
       },
-      "CustomerBasket": {
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "string",
-            "nullable": true
-          },
-          "items": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/BasketItem"
-            },
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "CustomerBasketDto": {
+      "Talabat.APIs.Dtos.CustomerBasketDto": {
         "required": [
           "id",
           "items"
@@ -763,13 +730,13 @@
           "items": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/BasketItemDto"
+              "$ref": "#/components/schemas/Talabat.APIs.Dtos.BasketItemDto"
             }
           }
         },
         "additionalProperties": false
       },
-      "LoginDto": {
+      "Talabat.APIs.Dtos.LoginDto": {
         "required": [
           "email",
           "password"
@@ -787,35 +754,67 @@
         },
         "additionalProperties": false
       },
-      "ProductBrand": {
+      "Talabat.APIs.Dtos.OrderAddressDto": {
+        "required": [
+          "city",
+          "country",
+          "firstName",
+          "lastName",
+          "street"
+        ],
         "type": "object",
         "properties": {
-          "id": {
-            "type": "integer",
-            "format": "int32"
+          "firstName": {
+            "minLength": 1,
+            "type": "string"
           },
-          "name": {
-            "type": "string",
-            "nullable": true
+          "lastName": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "street": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "city": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "country": {
+            "minLength": 1,
+            "type": "string"
           }
         },
         "additionalProperties": false
       },
-      "ProductCategory": {
+      "Talabat.APIs.Dtos.OrderDto": {
+        "required": [
+          "basketId",
+          "buyerEmail",
+          "deliveryMethodId",
+          "shippingAddress"
+        ],
         "type": "object",
         "properties": {
-          "id": {
+          "buyerEmail": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "basketId": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "deliveryMethodId": {
             "type": "integer",
             "format": "int32"
           },
-          "name": {
-            "type": "string",
-            "nullable": true
+          "shippingAddress": {
+            "$ref": "#/components/schemas/Talabat.APIs.Dtos.OrderAddressDto"
           }
         },
         "additionalProperties": false
       },
-      "ProductToReturnDto": {
+      "Talabat.APIs.Dtos.ProductToReturnDto": {
         "type": "object",
         "properties": {
           "id": {
@@ -857,32 +856,7 @@
         },
         "additionalProperties": false
       },
-      "ProductToReturnDtoPagination": {
-        "type": "object",
-        "properties": {
-          "pageIndex": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "pageSize": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "count": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "data": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/ProductToReturnDto"
-            },
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "RegisterDto": {
+      "Talabat.APIs.Dtos.RegisterDto": {
         "required": [
           "displayName",
           "email",
@@ -915,7 +889,7 @@
         },
         "additionalProperties": false
       },
-      "UserDto": {
+      "Talabat.APIs.Dtos.UserDto": {
         "type": "object",
         "properties": {
           "displayName": {
@@ -933,7 +907,32 @@
         },
         "additionalProperties": false
       },
-      "WeatherForecast": {
+      "Talabat.APIs.Helprer.Pagination`1[[Talabat.APIs.Dtos.ProductToReturnDto, Talabat.APIs, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]": {
+        "type": "object",
+        "properties": {
+          "pageIndex": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "count": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Talabat.APIs.Dtos.ProductToReturnDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Talabat.APIs.WeatherForecast": {
         "type": "object",
         "properties": {
           "date": {
@@ -950,6 +949,271 @@
             "readOnly": true
           },
           "summary": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Talabat.Core.Entities.Address": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "firstName": {
+            "type": "string",
+            "nullable": true
+          },
+          "lastName": {
+            "type": "string",
+            "nullable": true
+          },
+          "street": {
+            "type": "string",
+            "nullable": true
+          },
+          "city": {
+            "type": "string",
+            "nullable": true
+          },
+          "country": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Talabat.Core.Entities.BasketItem": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "productName": {
+            "type": "string",
+            "nullable": true
+          },
+          "pictureUrl": {
+            "type": "string",
+            "nullable": true
+          },
+          "price": {
+            "type": "number",
+            "format": "double"
+          },
+          "category": {
+            "type": "string",
+            "nullable": true
+          },
+          "brand": {
+            "type": "string",
+            "nullable": true
+          },
+          "quantity": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Talabat.Core.Entities.CustomerBasket": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Talabat.Core.Entities.BasketItem"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Talabat.Core.Entities.Order_Aggregate.Address": {
+        "type": "object",
+        "properties": {
+          "firstName": {
+            "type": "string",
+            "nullable": true
+          },
+          "lastName": {
+            "type": "string",
+            "nullable": true
+          },
+          "street": {
+            "type": "string",
+            "nullable": true
+          },
+          "city": {
+            "type": "string",
+            "nullable": true
+          },
+          "country": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Talabat.Core.Entities.Order_Aggregate.DeliveryMethod": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "shortName": {
+            "type": "string",
+            "nullable": true
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          },
+          "cost": {
+            "type": "number",
+            "format": "double"
+          },
+          "deliveryTime": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Talabat.Core.Entities.Order_Aggregate.Order": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "buyerEmail": {
+            "type": "string",
+            "nullable": true
+          },
+          "orderDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "status": {
+            "$ref": "#/components/schemas/Talabat.Core.Entities.Order_Aggregate.OrderStatus"
+          },
+          "shippingAddress": {
+            "$ref": "#/components/schemas/Talabat.Core.Entities.Order_Aggregate.Address"
+          },
+          "deliveryMethodId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "deliveryMethod": {
+            "$ref": "#/components/schemas/Talabat.Core.Entities.Order_Aggregate.DeliveryMethod"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Talabat.Core.Entities.Order_Aggregate.OrderItem"
+            },
+            "nullable": true
+          },
+          "subTotal": {
+            "type": "number",
+            "format": "double"
+          },
+          "total": {
+            "type": "number",
+            "format": "double",
+            "readOnly": true
+          },
+          "paymentIntentId": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Talabat.Core.Entities.Order_Aggregate.OrderItem": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "orderId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "product": {
+            "$ref": "#/components/schemas/Talabat.Core.Entities.Order_Aggregate.ProductItemOrdered"
+          },
+          "price": {
+            "type": "number",
+            "format": "double"
+          },
+          "quantity": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Talabat.Core.Entities.Order_Aggregate.OrderStatus": {
+        "enum": [
+          0,
+          1,
+          2
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "Talabat.Core.Entities.Order_Aggregate.ProductItemOrdered": {
+        "type": "object",
+        "properties": {
+          "productId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "productName": {
+            "type": "string",
+            "nullable": true
+          },
+          "pictureUrl": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Talabat.Core.Entities.ProductBrand": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Talabat.Core.Entities.ProductCategory": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "name": {
             "type": "string",
             "nullable": true
           }

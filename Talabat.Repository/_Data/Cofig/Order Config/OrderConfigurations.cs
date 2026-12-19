@@ -24,7 +24,7 @@ namespace Talabat.Repository._Data.Cofig.Order_Config
                     (item) =>(OrderStatus) Enum.Parse(typeof(OrderStatus), item)
                 );
             builder.HasOne(o => o.DeliveryMethod)
-                .WithMany(item=>item.Orders)
+                .WithMany()
                 .HasForeignKey(o => o.DeliveryMethodId)
                 .OnDelete(DeleteBehavior.SetNull);
             builder.Property(o => o.SubTotal)

@@ -14,6 +14,6 @@ namespace Talabat.Core.Entities.Order_Aggregate
         public string Description { get; set; } = null!;
         public decimal Cost { get; set; } = 0;
         public string DeliveryTime { get; set; } = null!;
-        public List<Order>? Orders { get; set; }
+
     }
 }

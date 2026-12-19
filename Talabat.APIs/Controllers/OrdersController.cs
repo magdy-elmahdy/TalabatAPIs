@@ -14,7 +14,13 @@ namespace Talabat.APIs.Controllers
 
         public OrdersController(
             IOrderService orderService,
-            IMapper mapper
+            IMapper mapper  
+
+
+
+
+
+
             )
         {
             _orderService = orderService;
@@ -25,7 +31,15 @@ namespace Talabat.APIs.Controllers
         {
            var address = _mapper.Map<OrderAddressDto, Talabat.Core.Entities.Order_Aggregate.Address>(orderDto.ShippingAddress);
            var order = await _orderService.CreateOrderAsync(orderDto.BuyerEmail, orderDto.BasketId, orderDto.DeliveryMethodId, address);
-            return Ok(order);
+            if (order == null)
+            {
+                return BadRequest();
+            }
+            else
+            {
+                return Ok(order);
+            }
+
         }
     }
 }

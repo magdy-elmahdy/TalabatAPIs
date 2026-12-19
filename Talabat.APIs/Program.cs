@@ -28,7 +28,13 @@ namespace Talabat.APIs
             
             webApplicationBuilder.Services.AddControllers();
             webApplicationBuilder.Services.AddEndpointsApiExplorer();
-            webApplicationBuilder.Services.AddSwaggerGen();
+            //webApplicationBuilder.Services.AddSwaggerGen();
+            webApplicationBuilder.Services.AddSwaggerGen(c =>
+            {
+                // الحل السحري لتجنب تعارض الأسماء المتشابهة لان الديفلت اسواجر بياخد اسم الكلاس بس مش بالنيم اسبيس
+                c.CustomSchemaIds(type => type.FullName);   
+                // باقي إعدادات الـ Swagger بتاعتك...
+            });
             webApplicationBuilder.Services.AddDbContext<StoreContext>(options =>
             {
                 options.UseSqlServer(webApplicationBuilder.Configuration.GetConnectionString("DefaultConnection"));
